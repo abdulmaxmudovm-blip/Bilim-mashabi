@@ -1,0 +1,5 @@
+{
+  "name": "LingoJoy - Til O'rganish",
+  "description": "Ingliz va Turk tillarini noldan qiziqarli va quvnoq usulda o'rganish platformasi.",
+  "requestFramePermissions": ["microphone"]
+}
