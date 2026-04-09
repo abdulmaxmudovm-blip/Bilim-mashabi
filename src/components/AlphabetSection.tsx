@@ -12,12 +12,12 @@ interface AlphabetItem {
 }
 
 const alphabetData: AlphabetItem[] = [
-  { letter: 'A', example: 'Apple', translation: 'Olma (Ayiq)', image: 'https://picsum.photos/seed/bear/400/400', pronunciation: 'ey' },
-  { letter: 'B', example: 'Bear', translation: 'Baliq (Ayiq emas, Baliq)', image: 'https://picsum.photos/seed/fish/400/400', pronunciation: 'bi' },
+  { letter: 'A', example: 'Ayiq', translation: 'Bear', image: 'https://picsum.photos/seed/bear/400/400', pronunciation: 'ey' },
+  { letter: 'B', example: 'Baliq', translation: 'Fish', image: 'https://picsum.photos/seed/fish/400/400', pronunciation: 'bi' },
   { letter: 'C', example: 'Cat', translation: 'Mushuk', image: 'https://picsum.photos/seed/cat/400/400', pronunciation: 'si' },
   { letter: 'D', example: 'Dog', translation: 'Kuchuk', image: 'https://picsum.photos/seed/dog/400/400', pronunciation: 'di' },
   { letter: 'E', example: 'Elephant', translation: 'Fil', image: 'https://picsum.photos/seed/elephant/400/400', pronunciation: 'i' },
-  { letter: 'F', example: 'Fish', translation: 'Baliq', image: 'https://picsum.photos/seed/fish2/400/400', pronunciation: 'ef' },
+  { letter: 'F', example: 'Flower', translation: 'Gul', image: 'https://picsum.photos/seed/flower/400/400', pronunciation: 'ef' },
   { letter: 'G', example: 'Giraffe', translation: 'Jirafa', image: 'https://picsum.photos/seed/giraffe/400/400', pronunciation: 'ji' },
   { letter: 'H', example: 'Horse', translation: 'Ot', image: 'https://picsum.photos/seed/horse/400/400', pronunciation: 'eych' },
   { letter: 'I', example: 'Ice cream', translation: 'Muzqaymoq', image: 'https://picsum.photos/seed/icecream/400/400', pronunciation: 'ay' },

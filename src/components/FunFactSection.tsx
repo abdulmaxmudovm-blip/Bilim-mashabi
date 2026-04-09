@@ -1,12 +1,7 @@
 
 import { motion } from "motion/react";
 import { Sparkles } from "lucide-react";
-
-interface FunFact {
-  id: string;
-  content: string;
-  language: 'en' | 'tr';
-}
+import { type FunFact } from "../data";
 
 interface FunFactSectionProps {
   facts: FunFact[];

@@ -15,7 +15,7 @@ import { lessons, funFacts, exercises } from "./data";
 import { BookOpen, Globe2, GraduationCap, Languages } from "lucide-react";
 
 export default function App() {
-  const [language, setLanguage] = useState<'en' | 'tr'>('en');
+  const [language, setLanguage] = useState<'en' | 'tr' | 'it'>('en');
 
   const filteredLessons = lessons.filter(l => l.language === language);
   const filteredFacts = funFacts.filter(f => f.language === language);
@@ -89,13 +89,13 @@ export default function App() {
             <span>Til o'rganish endi oson va qiziqarli!</span>
           </motion.div>
           
-          <motion.h1
+            <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
             className="text-6xl md:text-8xl font-black tracking-tight leading-[1.1] bg-clip-text text-transparent bg-gradient-to-b from-teal-900 to-teal-600"
           >
-            {language === 'en' ? 'Ingliz tilini' : 'Turk tilini'} <br />
+            {language === 'en' ? 'Ingliz tilini' : language === 'tr' ? 'Turk tilini' : 'IT sohasini'} <br />
             <span className="text-teal-600">noldan o'rganing</span>
           </motion.h1>
 

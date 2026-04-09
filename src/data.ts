@@ -6,13 +6,13 @@ export interface Lesson {
   type: 'video' | 'audio';
   url: string;
   thumbnail: string;
-  language: 'en' | 'tr';
+  language: 'en' | 'tr' | 'it';
 }
 
 export interface FunFact {
   id: string;
   content: string;
-  language: 'en' | 'tr';
+  language: 'en' | 'tr' | 'it';
 }
 
 export interface Exercise {
@@ -20,7 +20,7 @@ export interface Exercise {
   question: string;
   options: string[];
   correctAnswer: string;
-  language: 'en' | 'tr';
+  language: 'en' | 'tr' | 'it';
 }
 
 export const lessons: Lesson[] = [
@@ -139,6 +139,21 @@ export const funFacts: FunFact[] = [
     language: 'en',
   },
   {
+    id: 'f-en-3',
+    content: 'Ingliz tilidagi "Queue" so\'zi oxirgi 4 ta harfini olib tashlasangiz ham bir xil o\'qiladi.',
+    language: 'en',
+  },
+  {
+    id: 'f-en-4',
+    content: '"Pneumonoultramicroscopicsilicovolcanoconiosis" ingliz tilidagi eng uzun so\'z hisoblanadi.',
+    language: 'en',
+  },
+  {
+    id: 'f-en-5',
+    content: 'Ingliz tili dunyodagi 67 ta davlatning rasmiy tili hisoblanadi.',
+    language: 'en',
+  },
+  {
     id: 'f3',
     content: "Turk tili agglyutinativ til hisoblanadi, ya'ni so'zlarga qo'shimchalar qo'shib yangi ma'nolar yasaladi.",
     language: 'tr',
@@ -147,6 +162,21 @@ export const funFacts: FunFact[] = [
     id: 'f4',
     content: 'Turk tilida "O" harfi ham u, ham u (ayol), ham u (narsa) ma\'nosini bildiradi.',
     language: 'tr',
+  },
+  {
+    id: 'f-it-1',
+    content: 'Dunyodagi birinchi dasturchi ayol kishi bo\'lgan - Ada Lavleys.',
+    language: 'it',
+  },
+  {
+    id: 'f-it-2',
+    content: 'Python dasturlash tili nomi ilon emas, balki "Monty Python" komediya guruhi sharafiga qo\'yilgan.',
+    language: 'it',
+  },
+  {
+    id: 'f-it-3',
+    content: 'Internetdagi birinchi veb-sayt hali ham onlayn: info.cern.ch',
+    language: 'it',
   },
 ];
 
@@ -199,6 +229,27 @@ export const exercises: Exercise[] = [
     question: '"To run" fe\'li nima degani?',
     options: ['Yurish', 'Yugurish', 'Sakrash', 'O\'tirish'],
     correctAnswer: 'Yugurish',
+    language: 'en',
+  },
+  {
+    id: 'e-en-8',
+    question: '"Computer" so\'zining tarjimasi nima?',
+    options: ['Telefon', 'Kompyuter', 'Televizor', 'Radio'],
+    correctAnswer: 'Kompyuter',
+    language: 'en',
+  },
+  {
+    id: 'e-en-9',
+    question: 'Qaysi biri meva?',
+    options: ['Carrot', 'Banana', 'Potato', 'Onion'],
+    correctAnswer: 'Banana',
+    language: 'en',
+  },
+  {
+    id: 'e-en-10',
+    question: '"Green" qaysi rang?',
+    options: ['Qora', 'Oq', 'Yashil', 'Ko\'k'],
+    correctAnswer: 'Yashil',
     language: 'en',
   },
   // Turkish Exercises
@@ -257,5 +308,41 @@ export const exercises: Exercise[] = [
     options: ['Ketish', 'Kelish', 'Borish', 'Qolish'],
     correctAnswer: 'Kelish',
     language: 'tr',
+  },
+  // IT Exercises
+  {
+    id: 'it-1',
+    question: 'HTML nima uchun ishlatiladi?',
+    options: ['Veb-sayt tuzilishi', 'Dizayn', 'Ma\'lumotlar bazasi', 'O\'yinlar'],
+    correctAnswer: 'Veb-sayt tuzilishi',
+    language: 'it',
+  },
+  {
+    id: 'it-2',
+    question: 'Qaysi biri dasturlash tili emas?',
+    options: ['Python', 'Java', 'HTML', 'C++'],
+    correctAnswer: 'HTML',
+    language: 'it',
+  },
+  {
+    id: 'it-3',
+    question: 'CSS nima uchun javobgar?',
+    options: ['Logika', 'Tashqi ko\'rinish', 'Server', 'Xavfsizlik'],
+    correctAnswer: 'Tashqi ko\'rinish',
+    language: 'it',
+  },
+  {
+    id: 'it-4',
+    question: 'JavaScript qayerda ishlaydi?',
+    options: ['Faqat serverda', 'Faqat brauzerda', 'Ham brauzer, ham serverda', 'Faqat mobil ilovalarda'],
+    correctAnswer: 'Ham brauzer, ham serverda',
+    language: 'it',
+  },
+  {
+    id: 'it-5',
+    question: 'Dasturlashdagi xatolar nima deyiladi?',
+    options: ['Error', 'Bug', 'Mistake', 'Problem'],
+    correctAnswer: 'Bug',
+    language: 'it',
   },
 ];

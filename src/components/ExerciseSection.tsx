@@ -5,14 +5,7 @@ import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "motion/react";
 import confetti from "canvas-confetti";
 import { CheckCircle2, XCircle } from "lucide-react";
-
-interface Exercise {
-  id: string;
-  question: string;
-  options: string[];
-  correctAnswer: string;
-  language: 'en' | 'tr';
-}
+import { type Exercise } from "../data";
 
 interface ExerciseSectionProps {
   exercises: Exercise[];
